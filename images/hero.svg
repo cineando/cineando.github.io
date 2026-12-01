@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+  <!-- Ilustración original de CINEANDO: haz de proyector sobre montañas y andenes. -->
+  <defs>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F1F1F"/>
+      <stop offset=".65" stop-color="#3d0b12"/>
+      <stop offset="1" stop-color="#700917"/>
+    </linearGradient>
+    <linearGradient id="haz" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8EDE3" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#F8EDE3" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#cielo)"/>
+  <path d="M1500 70 200 760 760 900Z" fill="url(#haz)"/>
+  <circle cx="1190" cy="300" r="150" fill="#E6A93B" opacity=".22"/>
+  <circle cx="1190" cy="300" r="92" fill="#E6A93B" opacity=".28"/>
+  <path d="M0 640 210 440l130 110 190-250 210 270 150-130 220 220 180-190 140 150 170-120v400H0Z" fill="#4a0a11" opacity=".85"/>
+  <path d="M0 740 250 590l180 110 240-170 260 200 230-120 220 120 220-150v320H0Z" fill="#2c090d"/>
+  <g fill="none" stroke="#E6A93B" stroke-opacity=".22" stroke-width="3">
+    <path d="M0 790c260-40 520-40 780 0s560 40 820-10"/>
+    <path d="M0 825c260-40 520-40 780 0s560 40 820-10"/>
+    <path d="M0 860c260-40 520-40 780 0s560 40 820-10"/>
+  </g>
+  <path d="M1500 40h40v30h30v40h-30v30h-40v-30h-30V70h30Z" fill="#F8EDE3" opacity=".7"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Marca provisional de CINEANDO">
+  <!-- Marca PROVISIONAL original (no aprobada aún por el equipo): claqueta cuyo cuerpo
+       contiene un nevado escalonado, como andenes, bajo un sol ocre. Editable. -->
+  <rect width="64" height="64" rx="8" fill="#700917"/>
+  <g transform="rotate(-11 11 23)">
+    <path fill="#F8EDE3" d="M11 13h42v9H11z"/>
+    <path fill="#DA2B3A" d="M18 13h7l-6 9h-7zm14 0h7l-6 9h-7zm14 0h7l-6 9h-7z"/>
+  </g>
+  <path fill="#F8EDE3" d="M11 25h42v28H11z"/>
+  <path fill="#700917" d="M15 49v-5h5v-5h5v-5h5v-4h4v4h5v5h5v5h5v5z"/>
+  <circle cx="45.5" cy="33.5" r="4" fill="#E6A93B"/>
+</svg>
